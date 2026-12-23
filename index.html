@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>TIME</title>
+<meta name="description" content="Controle de tarefas da equipe: iniciar, finalizar, agendar e medir o tempo de cada função.">
+<meta name="theme-color" content="#121214">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="TIME">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#hoje" aria-label="TIME, página inicial">
+    <img src="icons/icon.svg" alt="" width="36" height="36">
+    <svg viewBox="0 0 798 190" height="17" aria-hidden="true"><path fill="currentColor" d="M0 0H200V48H124V190H76V48H0ZM250 0H298V190H250ZM348 190V0H409L458 124L507 0H568V190H522V78L478 190H438L394 78V190ZM618 0H798V48H666V72H786V118H666V142H798V190H618Z"/></svg>
+  </a>
+  <nav id="nav" aria-label="Principal"></nav>
+</header>
+<main id="tela" tabindex="-1"></main>
+<dialog id="dlg" aria-labelledby="dlg-titulo"></dialog>
+<dialog id="alerta" aria-labelledby="alerta-titulo"></dialog>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript>O TIME precisa de JavaScript para funcionar.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
